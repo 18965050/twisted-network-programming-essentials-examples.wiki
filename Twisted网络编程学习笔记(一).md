@@ -110,4 +110,4 @@ protocol表示如何异步的处理网络事件. Twisted已经实现了很多应
 每个连接都会创建一个protocol对象并在连接回收时释放.也就是说持久化的配置信息不会保存在protocol中,而会保存在protocol.Factory或protocol.ClientFactory类中,通过buildProtocol()方法来给每个连接创建protocol
 
 ### 解耦Transport和Protocol
-twisted实现的一个主要决策时完全解耦Transport和Protocol.解耦将会使不同的Protocol使用相同的Transport
+twisted实现的一个主要决策是完全解耦Transport和Protocol.解耦将会使不同的Protocol使用相同的Transport
